@@ -26,7 +26,7 @@ public class GameSettings : MonoBehaviour
     private const string MusicKey = "MusicVolume";
     private const string SfxKey = "SFXVolume";
     private const string VoiceKey = "VoiceVolume";
-    private const string LanguageKey = "Language";
+    private const string LanguageKey = "SelectedLanguage";
 
     private void Awake()
     {
@@ -71,7 +71,7 @@ public class GameSettings : MonoBehaviour
 
     public string GetLanguage()
     {
-        return PlayerPrefs.GetString(LanguageKey, "English");
+        return PlayerPrefs.GetString(LanguageKey, "Bulgarian");
     }
 
     public void LoadSettings()

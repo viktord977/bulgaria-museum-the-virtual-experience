@@ -326,13 +326,13 @@ public class PauseSystem : MonoBehaviour
     {
         while (true)
         {
-            loadingText.text = "Loading.";
+            loadingText.text = UiLocalizer.Translate("Loading.");
             yield return new WaitForSecondsRealtime(0.35f);
 
-            loadingText.text = "Loading..";
+            loadingText.text = UiLocalizer.Translate("Loading..");
             yield return new WaitForSecondsRealtime(0.35f);
 
-            loadingText.text = "Loading...";
+            loadingText.text = UiLocalizer.Translate("Loading...");
             yield return new WaitForSecondsRealtime(0.35f);
         }
     }

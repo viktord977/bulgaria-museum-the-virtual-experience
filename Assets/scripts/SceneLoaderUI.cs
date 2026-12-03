@@ -24,7 +24,7 @@ public class SceneLoaderUI : MonoBehaviour
 
     private void Awake()
     {
-        if (loadingText) loadingText.text = baseText;
+        if (loadingText) loadingText.text = UiLocalizer.Translate(baseText);
         if (loadingPanel) loadingPanel.SetActive(false);
     }
 
@@ -81,7 +81,7 @@ public class SceneLoaderUI : MonoBehaviour
             dots = (dots + 1) % 4;
 
             if (loadingText)
-                loadingText.text = baseText + new string('.', dots);
+                loadingText.text = UiLocalizer.Translate(baseText) + new string('.', dots);
 
             yield return new WaitForSeconds(dotInterval);
         }

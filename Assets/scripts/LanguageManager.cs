@@ -13,7 +13,7 @@ public class LanguageManager : MonoBehaviour
 
     private const string LanguageKey = "SelectedLanguage";
 
-    public Language CurrentLanguage { get; private set; } = Language.English;
+    public Language CurrentLanguage { get; private set; } = Language.Bulgarian;
 
     public UnityEvent OnLanguageChanged = new UnityEvent();
 
@@ -53,7 +53,7 @@ public class LanguageManager : MonoBehaviour
 
     private void LoadLanguage()
     {
-        string savedLanguage = PlayerPrefs.GetString(LanguageKey, Language.English.ToString());
+        string savedLanguage = PlayerPrefs.GetString(LanguageKey, Language.Bulgarian.ToString());
 
         if (System.Enum.TryParse(savedLanguage, out Language loadedLanguage))
         {
@@ -61,7 +61,7 @@ public class LanguageManager : MonoBehaviour
         }
         else
         {
-            CurrentLanguage = Language.English;
+            CurrentLanguage = Language.Bulgarian;
         }
     }
 }

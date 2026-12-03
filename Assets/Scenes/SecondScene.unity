@@ -215,7 +215,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\t      ROOM TWO\nPanagyurishte  tressure"
+  m_text: "HALL II\nPanagyurishte Treasure"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f8802cdf5316acb45b71a160083153ee, type: 2}
   m_sharedMaterial: {fileID: -6269700506862428983, guid: f8802cdf5316acb45b71a160083153ee, type: 2}
@@ -1052,7 +1052,7 @@ MonoBehaviour:
   liftButton: {fileID: 0}
   createLiftButtonIfMissing: 1
   liftButtonHeight: 0.55
-  liftButtonLabel: "Lift / \u041F\u043E\u0432\u0434\u0438\u0433\u043D\u0438"
+  liftButtonLabel: Lift
   fitColliderToMesh: 1
   logStateChanges: 1
   grabInteractable: {fileID: 1283156311}
