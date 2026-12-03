@@ -48,7 +48,6 @@ Take the package `BulgariaVirtualMuseum-Windows.zip` (made by the build step bel
 | `Documentation/` | Project documentation, flyer and presentation |
 | `Tools/` | Script that generated the background music, the wood texture and three narrations |
 | `CREDITS.md` | Authors, licences and AI tools |
-| `SUBMISSION.md` | What is still to be done before the tournament |
 
 Adding a Bulgarian translation for a new on-screen text takes one line in `Assets/scripts/UiLocalizer.cs`.
 
