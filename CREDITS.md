@@ -23,7 +23,15 @@ Material listed here keeps its own licence and is not covered by the project's G
 |---|---|---|
 | [Mannlicher M95](https://sketchfab.com/3d-models/mannlicher-m95-infanterie-repetier-gewehr-m95-a5387036a8e84edf88fdcc96c7c88f61) (`mannlicher_m95….glb`) | Vasikle | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Амфора от Панагюрското съкровище](https://sketchfab.com/3d-models/f4d651a377fd424b882c0d38aebf1a89) (`Assets/Prefabs/f4d651….glb`, not used in a scene) | kristiqn6196 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [VR Moody Lighting Art Gallery Scene 06](https://sketchfab.com/3d-models/vr-moody-lighting-art-gallery-scene-06-00096961521145f9a8c964fd98c3dca0) (`vr-moody-lighting-art-gallery-scene-06/`, gallery interior) | BehNaM (GbehnamG) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [787102 Montare Osgona chandelier](https://sketchfab.com/3d-models/787102-montare-osgona-chandelier-9cb5d13365904384a835e438e6cfebfc) (`787102-montare-osgona-chandelier/`) | LIGHTSTAR GROUP | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Button Round Flat](https://sketchfab.com/3d-models/button-round-flat-c7e7966f8a7c49b8a7bae8974d08e120) (`button-round-flat/`, not used in a scene) | The Lost Sock | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Roman Column](https://sketchfab.com/3d-models/roman-column-6039fc8edd4e48609c39e0a12687d7e2) (`roman-column/`, not used in a scene) | aidy.vg | Sketchfab Free Standard — not covered by Creative Commons |
+| [Marble019 textures](https://ambientcg.com/view?id=Marble019) (in `roman-column/textures/`) | ambientCG | CC0 |
+| Concrete Wall material (textures in `3d/pillar/Concrete/`) | Steffen, via [BlenderKit](https://www.blenderkit.com) | BlenderKit Royalty Free |
 | `Meshy_AI_*` folders, `Tmansoldeir/` | generated with [Meshy](https://www.meshy.ai) (AI) | Meshy's terms for the plan used — **confirm** |
+
+Sketchfab sources were identified in December 2026 and matched by triangle count. The models are scaled and placed in the Unity scenes, with materials set up in Unity.
 
 ## Fonts, interface and environment
 
@@ -39,10 +47,7 @@ Material listed here keeps its own licence and is not covered by the project's G
 
 The origin of these files is not recorded in the repository. Add the author and licence, or replace them.
 
-- `Assets/vr-moody-lighting-art-gallery-scene-06/` — gallery interior
-- `Assets/787102-montare-osgona-chandelier/` — chandelier
-- `Assets/roman-column/`, `Assets/3d/pillar/` — columns
-- `Assets/button-round-flat/` — 3D button
+- `Assets/3d/pillar/Acient_Pillar.fbx` — pillar model (its concrete textures are credited above)
 - `Assets/Menu Buttons/` — button pack (the Bulgarian buttons in `Assets/Resources/Localization/` are derived from it)
 - `Assets/riffle.mp3`, `Assets/Sounds/ui_click.wav`, `Assets/Sounds/ui_hover.wav` — sound effects
 - `Assets/viber_image_2026-05-04_22-18-01-412.png` — button background
