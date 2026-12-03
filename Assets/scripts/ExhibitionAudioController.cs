@@ -14,15 +14,12 @@ public class ExhibitionAudioController : MonoBehaviour
     [SerializeField] private string playerTag = "Player";
 
     private bool playerInside = false;
-    private bool detailedAudioIsActive = false;
 
     private void OnTriggerEnter(Collider other)
     {
         if (!other.CompareTag(playerTag)) return;
 
         playerInside = true;
-        detailedAudioIsActive = false;
-
         PlayIntroAudio();
     }
 
@@ -31,8 +28,6 @@ public class ExhibitionAudioController : MonoBehaviour
         if (!other.CompareTag(playerTag)) return;
 
         playerInside = false;
-        detailedAudioIsActive = false;
-
         StopAllAudio();
     }
 
@@ -51,8 +46,6 @@ public class ExhibitionAudioController : MonoBehaviour
         if (!playerInside) return;
 
         StopAllAudio();
-
-        detailedAudioIsActive = true;
 
         AudioSource selectedDetailed = GetDetailedAudio();
 

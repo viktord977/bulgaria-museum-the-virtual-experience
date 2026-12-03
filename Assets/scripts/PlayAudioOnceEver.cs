@@ -1,5 +1,9 @@
+using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Plays a greeting the first time the visitor reaches it after starting the program.
+/// </summary>
 [RequireComponent(typeof(AudioSource))]
 public class PlayAudioOnceEver : MonoBehaviour
 {
@@ -9,48 +13,34 @@ public class PlayAudioOnceEver : MonoBehaviour
     [Header("Playback")]
     [SerializeField] private bool playOnStart = true;
     [SerializeField] private float delaySeconds = 0f;
+    [SerializeField] private AudioClip bulgarianClip;
 
-    [Tooltip("If true, it will mark as played even if the AudioSource/clip is missing.")]
-    [SerializeField] private bool markPlayedEvenIfMissing = false;
+    // Cleared on every program start, so each new visit is greeted again.
+    private static readonly HashSet<string> played = new HashSet<string>();
 
-    private AudioSource src;
-
-    private void Awake()
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetPlayed()
     {
-        src = GetComponent<AudioSource>();
+        played.Clear();
     }
 
     private void Start()
     {
-        if (!playOnStart) return;
+        AudioSource source = GetComponent<AudioSource>();
 
-        // Already played in the past? (even across app restarts)
-        if (PlayerPrefs.GetInt(uniqueKey, 0) == 1)
-            return;
+        // The source must not start by itself, or both languages could be heard.
+        source.Stop();
 
-        // If missing, optionally mark played anyway to avoid future attempts
-        if (src == null || src.clip == null)
-        {
-            if (markPlayedEvenIfMissing)
-            {
-                PlayerPrefs.SetInt(uniqueKey, 1);
-                PlayerPrefs.Save();
-            }
-            return;
-        }
+        if (!playOnStart || played.Contains(uniqueKey)) return;
 
-        // Mark as played immediately so it won't replay if scene reloads quickly
-        PlayerPrefs.SetInt(uniqueKey, 1);
-        PlayerPrefs.Save();
+        if (UiLocalizer.IsBulgarian && bulgarianClip != null)
+            source.clip = bulgarianClip;
 
-        if (delaySeconds > 0f) src.PlayDelayed(delaySeconds);
-        else src.Play();
-    }
+        if (source.clip == null) return;
 
-    // Optional: call this if you want to reset for testing
-    public void ResetPlayedFlag()
-    {
-        PlayerPrefs.DeleteKey(uniqueKey);
-        PlayerPrefs.Save();
+        played.Add(uniqueKey);
+
+        if (delaySeconds > 0f) source.PlayDelayed(delaySeconds);
+        else source.Play();
     }
 }

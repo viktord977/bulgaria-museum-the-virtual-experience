@@ -35,7 +35,7 @@ public class MuseumArtifactReturnOnly : MonoBehaviour
     [SerializeField] private Button liftButton;
     [SerializeField] private bool createLiftButtonIfMissing = true;
     [SerializeField] private float liftButtonHeight = 0.55f;
-    [SerializeField] private string liftButtonLabel = "Lift / Повдигни";
+    [SerializeField] private string liftButtonLabel = "Lift";
 
     [Header("Collider")]
     [Tooltip("Refit the BoxCollider to the mesh at startup so the grab volume always surrounds the vase.")]
@@ -455,6 +455,7 @@ public class MuseumArtifactReturnOnly : MonoBehaviour
         label.alignment = TextAlignmentOptions.Center;
         label.color = Color.black;
         label.raycastTarget = false;
+        UiLocalizer.Attach(label.gameObject);
 
         return button;
     }

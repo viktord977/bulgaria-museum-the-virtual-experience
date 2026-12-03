@@ -87,7 +87,7 @@ public class XRButtonFX : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     {
         if (!audioSource || !clip) return;
 
-        float sfx = AudioSettings.Instance ? AudioSettings.Instance.GetSfx() : 1f;
+        float sfx = PlayerPrefs.GetFloat("SFXVolume", 1f);
         audioSource.PlayOneShot(clip, volumeScale * sfx);
     }
 
