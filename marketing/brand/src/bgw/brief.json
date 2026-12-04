@@ -1,0 +1,29 @@
+{
+  "schema": "brand-identity/brief@1",
+  "brand": "bgw",
+  "tagline": "",
+  "site": null,
+  "languages": [
+    "en",
+    "bg"
+  ],
+  "doc_lang": "en",
+  "numbers": false,
+  "components": {
+    "logo": "new",
+    "type": "new",
+    "palette": "new"
+  },
+  "sources": {},
+  "sets": 3,
+  "sector": "",
+  "audience": "",
+  "attributes": [],
+  "competitors": [],
+  "axes": [],
+  "copy": {
+    "sentence": "",
+    "nav": [],
+    "cta": ""
+  }
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="[[lang]]">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[[meta_title]]</title>
+<meta name="description" content="[[meta_desc]]">
+<meta name="theme-color" content="#0a0e0c">
+{{CANONICAL}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="[[site_name]]">
+<meta property="og:title" content="[[meta_title]]">
+<meta property="og:description" content="[[meta_desc]]">
+<meta property="og:locale" content="{{OGLOCALE}}">
+<meta property="og:locale:alternate" content="{{OGLOCALE_ALT}}">
+{{OGIMAGE}}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{R}}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{R}}assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="{{R}}assets/apple-touch-icon.png">
+<link rel="preload" href="{{R}}assets/fonts/AlegreyaSC-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{R}}assets/fonts/Alegreya-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{R}}css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">[[skip]]</a>
+<header class="site-header" id="top">
+ <div class="bar">
+  <a class="brand" href="#top" aria-label="[[site_name]]">
+   {{LOGO}}
+   <span class="brand-name sc">[[site_name]]</span>
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="[[menu_open]]" data-close="[[menu_close]]"><span class="menu-label">[[menu_open]]</span><span class="menu-icon" aria-hidden="true"></span></button>
+  <nav id="nav" class="nav" aria-label="[[nav_label]]">
+   <ul>
+    <li><a href="#top">[[nav_home]]</a></li>
+    <li><a href="#about">[[nav_about]]</a></li>
+    <li><a href="#experience">[[nav_experience]]</a></li>
+    <li><a href="#gallery">[[nav_gallery]]</a></li>
+    <li><a href="#team">[[nav_team]]</a></li>
+    <li><a href="#download">[[nav_download]]</a></li>
+   </ul>
+   <div class="lang" role="group" aria-label="[[lang_group]]"><span class="lang-here" aria-current="true">[[switch_here]]</span><span class="lang-sep" aria-hidden="true">/</span><a class="lang-other" href="{{ALT}}" hreflang="{{ALTLANG}}" lang="{{ALTLANG}}" aria-label="[[switch_label]]">[[switch_code]]</a></div>
+  </nav>
+ </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-h">
+ <img class="hero-img" src="{{R}}assets/img/treasure-1200.webp" srcset="{{R}}assets/img/treasure-600.webp 600w, {{R}}assets/img/treasure-1200.webp 1200w" sizes="100vw" width="1200" height="675" alt="[[hero_img_alt]]" fetchpriority="high">
+ <div class="hero-in wrap">
+  <h1 id="hero-h" class="sc">[[hero_h1]]</h1>
+  <p class="lede">[[hero_lede]]</p>
+  <p class="actions"><a class="btn btn-solid" href="#experience">[[hero_cta1]]</a><a class="btn btn-line" href="#download">[[hero_cta2]]</a></p>
+ </div>
+</section>
+
+<section class="sec about" id="about" aria-labelledby="about-h">
+ <div class="wrap split">
+  <h2 id="about-h" class="sc reveal">[[about_h]]</h2>
+  <div class="reveal">
+   <p class="big">[[about_p1]]</p>
+   <p>[[about_p2]]</p>
+   <p>[[about_p3]]</p>
+  </div>
+ </div>
+ <div class="wrap">
+  <dl class="facts reveal">
+   <div><dt>[[fact1_l]]</dt><dd>[[fact1_n]]</dd></div>
+   <div><dt>[[fact2_l]]</dt><dd>[[fact2_n]]</dd></div>
+   <div><dt>[[fact3_l]]</dt><dd>[[fact3_n]]</dd></div>
+  </dl>
+  <p class="note reveal">[[about_tournament]]</p>
+ </div>
+</section>
+
+<section class="sec experience" id="experience" aria-labelledby="exp-h">
+ <div class="wrap">
+  <div class="split head">
+   <h2 id="exp-h" class="sc reveal">[[exp_h]]</h2>
+   <p class="big reveal">[[exp_intro]]</p>
+  </div>
+  <ol class="halls">
+   <li class="hall reveal">
+    <img src="{{R}}assets/img/shipka-600.webp" width="600" height="338" alt="" loading="lazy">
+    <p class="hall-n sc"><span class="visually-hidden">[[hall_word]] </span>I</p>
+    <h3>[[h1_t]]</h3><p>[[h1_p]]</p>
+   </li>
+   <li class="hall reveal">
+    <img src="{{R}}assets/img/treasure-600.webp" width="600" height="338" alt="" loading="lazy">
+    <p class="hall-n sc"><span class="visually-hidden">[[hall_word]] </span>II</p>
+    <h3>[[h2_t]]</h3><p>[[h2_p]]</p>
+   </li>
+   <li class="hall reveal">
+    <img src="{{R}}assets/img/ww2-600.webp" width="600" height="338" alt="" loading="lazy">
+    <p class="hall-n sc"><span class="visually-hidden">[[hall_word]] </span>III</p>
+    <h3>[[h3_t]]</h3><p>[[h3_p]]</p>
+   </li>
+  </ol>
+  <div class="split feats">
+   <h3 class="sc reveal">[[feat_h]]</h3>
+   <ul class="feat-list reveal">
+    <li><h4>[[f1_t]]</h4><p>[[f1_p]]</p></li>
+    <li><h4>[[f2_t]]</h4><p>[[f2_p]]</p></li>
+    <li><h4>[[f3_t]]</h4><p>[[f3_p]]</p></li>
+    <li><h4>[[f4_t]]</h4><p>[[f4_p]]</p></li>
+    <li><h4>[[f5_t]]</h4><p>[[f5_p]]</p></li>
+   </ul>
+  </div>
+  <p class="platform reveal">[[platform]]</p>
+ </div>
+</section>
+
+<section class="sec gallery" id="gallery" aria-labelledby="gal-h">
+ <div class="wrap">
+  <div class="split head">
+   <h2 id="gal-h" class="sc reveal">[[gal_h]]</h2>
+   <p class="big reveal">[[gal_intro]]</p>
+  </div>
+  <ul class="grid">
+   {{GALLERY}}
+  </ul>
+ </div>
+ <dialog class="lightbox" id="lightbox" aria-label="[[gal_dialog]]" data-of="[[gal_of]]">
+  <figure><img src="" alt="" id="lb-img"><figcaption><span id="lb-cap"></span> <span class="lb-count" id="lb-count"></span></figcaption></figure>
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="[[gal_close]]">×</button>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="[[gal_prev]]">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="[[gal_next]]">›</button>
+ </dialog>
+</section>
+
+<section class="sec team" id="team" aria-labelledby="team-h">
+ <div class="wrap">
+  <div class="split head">
+   <h2 id="team-h" class="sc reveal">[[team_h]]</h2>
+   <p class="big reveal">[[team_intro]]</p>
+  </div>
+  <ul class="people">
+   <li class="reveal"><h3 class="sc">[[p1_name]]</h3><p>[[p1_role]]</p></li>
+   <li class="reveal"><h3 class="sc">[[p2_name]]</h3><p>[[p2_role]]</p></li>
+  </ul>
+  <p class="note reveal">[[supervisor]]</p>
+  <p class="note reveal">[[team_note]] <a href="[[credits_url]]" target="_blank" rel="noopener noreferrer">[[credits_link]]</a>.</p>
+ </div>
+</section>
+
+<section class="sec download" id="download" aria-labelledby="dl-h">
+ <div class="wrap">
+  <h2 id="dl-h" class="sc reveal">[[dl_h]]</h2>
+  <div class="split dl-top">
+   <p class="big reveal">[[dl_p]]</p>
+   <div class="reveal">
+    <a class="btn btn-solid btn-xl" href="[[repo_url]]" target="_blank" rel="noopener noreferrer">[[dl_btn]]</a>
+    <p class="btn-note">[[dl_btn_note]]</p>
+   </div>
+  </div>
+  <div class="dl-cols">
+   <div class="reveal"><h3 class="sc">[[req_h]]</h3><ul class="plain"><li>[[req1]]</li><li>[[req2]]</li><li>[[req3]]</li></ul></div>
+   <div class="reveal"><h3 class="sc">[[build_h]]</h3><ol><li>[[b1]]</li><li>[[b2]]</li><li>[[b3]]</li><li>[[b4]]</li></ol></div>
+   <div class="reveal"><h3 class="sc">[[pkg_h]]</h3><ol><li>[[k1]]</li><li>[[k2]]</li><li>[[k3]]</li><li>[[k4]]</li></ol></div>
+  </div>
+  <p class="warn reveal">[[dl_warn]]</p>
+ </div>
+</section>
+</main>
+<footer class="site-footer">
+ <div class="wrap foot-grid">
+  <div>
+   <a class="brand" href="#top" aria-label="[[site_name]]">{{LOGO}}<span class="brand-name sc">[[site_name]]</span></a>
+   <p>[[foot_tag]]</p>
+  </div>
+  <nav aria-label="[[foot_nav]]"><h2 class="foot-h">[[foot_nav]]</h2>
+   <ul><li><a href="#about">[[nav_about]]</a></li><li><a href="#experience">[[nav_experience]]</a></li><li><a href="#gallery">[[nav_gallery]]</a></li><li><a href="#team">[[nav_team]]</a></li><li><a href="#download">[[nav_download]]</a></li></ul>
+  </nav>
+  <nav aria-label="[[foot_links]]"><h2 class="foot-h">[[foot_links]]</h2>
+   <ul><li><a href="[[repo_url]]" target="_blank" rel="noopener noreferrer">[[foot_repo]]</a></li><li><a href="[[credits_url]]" target="_blank" rel="noopener noreferrer">[[foot_credits]]</a></li><li><a href="{{PRIVACY}}">[[foot_privacy]]</a></li></ul>
+  </nav>
+ </div>
+ <div class="wrap foot-base"><div class="foot-base-in"><p>[[foot_copy]]</p><p>[[foot_school]]</p></div></div>
+</footer>
+<script src="{{R}}js/site.js" defer></script>
+</body>
+</html>

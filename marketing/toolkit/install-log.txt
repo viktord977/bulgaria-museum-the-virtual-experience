@@ -1,0 +1,14 @@
+Command line alias added: "ffplay"
+Command line alias added: "ffprobe"
+Successfully installed
+You cancelled the installation.
+Installer failed with exit code: 1602
+Installer log is available at: C:\Users\vikto\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\DiagOutputDir\Inkscape.Inkscape.1.4.4-26-12-04-14-08-21.log
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+npm notice To update run: npm install -g npm@11.21.3
+npm notice
+
+[notice] A new release of pip is available: 25.3 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip

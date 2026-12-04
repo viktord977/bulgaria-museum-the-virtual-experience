@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Виртуален музей България — българската история във виртуална реалност</title>
+<meta name="description" content="Образователен VR музей с три зали: Шипка, Панагюрското съкровище и България през Втората световна война. Гласови разкази на български и английски. Проект на ученици от ЧПГДН „СофтУни БУДИТЕЛ“.">
+<meta name="theme-color" content="#0a0e0c">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Виртуален музей България">
+<meta property="og:title" content="Виртуален музей България — българската история във виртуална реалност">
+<meta property="og:description" content="Образователен VR музей с три зали: Шипка, Панагюрското съкровище и България през Втората световна война. Гласови разкази на български и английски. Проект на ученици от ЧПГДН „СофтУни БУДИТЕЛ“.">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:locale:alternate" content="en_GB">
+<!-- og:image needs an absolute URL: build with --base https://your-site/ -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/AlegreyaSC-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Alegreya-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Към съдържанието</a>
+<header class="site-header" id="top">
+ <div class="bar">
+  <a class="brand" href="#top" aria-label="Виртуален музей България">
+   <svg class="logo" viewBox="14 0 72 100" aria-hidden="true" focusable="false"><path class="p" d="M34 6L66 6L61.391 12.453C83.174 9.307 90.153 31.743 72.697 46.428C74.279 49.374 75.303 52.627 75.787 56L24.213 56C24.697 52.627 25.721 49.374 27.303 46.428C9.847 31.743 16.826 9.307 38.609 12.453ZM24.175 65L75.825 65C75.128 70.336 73.165 75.569 70 80C66 86 63 88 61 90L65 95L35 95L39 90C37 88 34 86 30 80C26.835 75.569 24.872 70.336 24.175 65ZM57.752 22.728C57.694 26.795 58.932 31.398 62 36C63.344 36.672 64.589 37.443 65.737 38.3C73.774 29.78 70.681 22.434 57.752 22.728ZM34.263 38.3C35.411 37.443 36.656 36.672 38 36C41.068 31.398 42.306 26.795 42.248 22.728C29.319 22.434 26.226 29.78 34.263 38.3Z"/><path class="a" d="M24.175 65C23.781 61.991 23.79 58.95 24.213 56L75.787 56C76.21 58.95 76.219 61.991 75.825 65L24.175 65Z"/></svg>
+   <span class="brand-name sc">Виртуален музей България</span>
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Меню" data-close="Затвори менюто"><span class="menu-label">Меню</span><span class="menu-icon" aria-hidden="true"></span></button>
+  <nav id="nav" class="nav" aria-label="Основна навигация">
+   <ul>
+    <li><a href="#top">Начало</a></li>
+    <li><a href="#about">За проекта</a></li>
+    <li><a href="#experience">Преживяването</a></li>
+    <li><a href="#gallery">Галерия</a></li>
+    <li><a href="#team">Екипът</a></li>
+    <li><a href="#download">Изтегляне</a></li>
+   </ul>
+   <div class="lang" role="group" aria-label="Език"><span class="lang-here" aria-current="true">BG</span><span class="lang-sep" aria-hidden="true">/</span><a class="lang-other" href="en/" hreflang="en" lang="en" aria-label="EN, English">EN</a></div>
+  </nav>
+ </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-h">
+ <img class="hero-img" src="assets/img/treasure-1200.webp" srcset="assets/img/treasure-600.webp 600w, assets/img/treasure-1200.webp 1200w" sizes="100vw" width="1200" height="675" alt="Зала II на музея: стена с витрина, поставка с предмет и два полилея на тавана" fetchpriority="high">
+ <div class="hero-in wrap">
+  <h1 id="hero-h" class="sc">Преживей българската история както никога досега.</h1>
+  <p class="lede">Разгледай историческото наследство на България във виртуална реалност — така историята се приближава до новото поколение.</p>
+  <p class="actions"><a class="btn btn-solid" href="#experience">Разгледай музея</a><a class="btn btn-line" href="#download">Изтегли проекта</a></p>
+ </div>
+</section>
+
+<section class="sec about" id="about" aria-labelledby="about-h">
+ <div class="wrap split">
+  <h2 id="about-h" class="sc reveal">Музей, през който можеш да вървиш</h2>
+  <div class="reveal">
+   <p class="big">Виртуален музей България е образователен триизмерен музей във виртуална реалност. Той представя три теми от българската история и културното наследство чрез изображения, гласови разкази и триизмерен предмет, който можеш да хванеш и разгледаш.</p>
+   <p>Целта е историята да се преживява, а не само да се чете. Посетителят сам избира зала, приближава експонатите, слуша разказа и разглежда предмета отблизо. Учебниците дават текст и снимки, а виртуалните обиколки на плосък екран — картина. Тук стоиш в самото пространство.</p>
+   <p>Проектът не заменя посещението в истински музей. Той добавя тематично VR преживяване на български и английски, което се управлява с контролери.</p>
+  </div>
+ </div>
+ <div class="wrap">
+  <dl class="facts reveal">
+   <div><dt>зали</dt><dd>3</dd></div>
+   <div><dt>експозиционни теми</dt><dd>11</dd></div>
+   <div><dt>езика — български и английски</dt><dd>2</dd></div>
+  </dl>
+  <p class="note reveal">Проектът участва в Националния есенен ИТ турнир „Джон Атанасов“ 2026/2027, категория „Софтуерни приложения“, VIII–X клас.</p>
+ </div>
+</section>
+
+<section class="sec experience" id="experience" aria-labelledby="exp-h">
+ <div class="wrap">
+  <div class="split head">
+   <h2 id="exp-h" class="sc reveal">Какво има вътре</h2>
+   <p class="big reveal">Три зали, свързани от централен хъб. От конзолата в хъба избираш къде да отидеш.</p>
+  </div>
+  <ol class="halls">
+   <li class="hall reveal">
+    <img src="assets/img/shipka-600.webp" width="600" height="338" alt="" loading="lazy">
+    <p class="hall-n sc"><span class="visually-hidden">Зала </span>I</p>
+    <h3>Защитата на връх Шипка</h3><p>Боевете за прохода, историческа гравюра, изглед към прохода от въздуха и съвременният паметник.</p>
+   </li>
+   <li class="hall reveal">
+    <img src="assets/img/treasure-600.webp" width="600" height="338" alt="" loading="lazy">
+    <p class="hall-n sc"><span class="visually-hidden">Зала </span>II</p>
+    <h3>Панагюрското златно съкровище</h3><p>Откриването през 1949 г. и тракийското златарство, с предмет, който можеш да повдигнеш и завъртиш. Съдът е 3D модел, създаден с изкуствен интелект, и не е точно копие на предмет от съкровището.</p>
+   </li>
+   <li class="hall reveal">
+    <img src="assets/img/ww2-600.webp" width="600" height="338" alt="" loading="lazy">
+    <p class="hall-n sc"><span class="visually-hidden">Зала </span>III</p>
+    <h3>България през Втората световна война</h3><p>Присъединяването към Тристранния пакт през 1941 г., армията, спасяването на евреите в предвоенните граници на страната и промяната през 1944 г. Разказът още не обхваща депортирането на евреите от земите под българско управление през 1943 г.; това допълнение предстои.</p>
+   </li>
+  </ol>
+  <div class="split feats">
+   <h3 class="sc reveal">Как се разглежда</h3>
+   <ul class="feat-list reveal">
+    <li><h4>Ходи или се телепортирай</h4><p>Придвижвай се с джойстика или се телепортирай — както ти е по-удобно.</p></li>
+    <li><h4>Разказ при всеки експонат</h4><p>Щом се приближиш до експонат, звучи кратко съобщение. Бутонът до картината пуска подробния разказ; нов разказ спира предишния.</p></li>
+    <li><h4>Съд, който можеш да държиш</h4><p>В зала II повдигаш съда с контролерите, разглеждаш го отвсякъде и го връщаш на поставката.</p></li>
+    <li><h4>Два езика</h4><p>Надписите, бутоните и разказите следват избрания език. Сменя се от хъба. Повечето разкази са с гласове, създадени с изкуствен интелект.</p></li>
+    <li><h4>Пауза и звук</h4><p>Меню за пауза и настройки на звука с плъзгачи.</p></li>
+   </ul>
+  </div>
+  <p class="platform reveal">Работи на Windows компютър, който поддържа PCVR, с Meta Quest 2 и контролери, свързани чрез Quest Link или Air Link. Самостоятелна версия за Quest предстои.</p>
+ </div>
+</section>
+
+<section class="sec gallery" id="gallery" aria-labelledby="gal-h">
+ <div class="wrap">
+  <div class="split head">
+   <h2 id="gal-h" class="sc reveal">Вътре в музея</h2>
+   <p class="big reveal">Кадри от проекта, направени в редактора на Unity без VR очила. Интерфейсът е на български.</p>
+  </div>
+  <ul class="grid">
+   <li><figure><button type="button" class="thumb" data-full="assets/img/treasure-1200.webp" data-alt="Зала II с полилеи на тавана, поставка с предмет и витрина вляво" data-caption="Зала II — съкровището" aria-label="Увеличи снимката: Зала II — съкровището"><img src="assets/img/treasure-600.webp" width="600" height="338" alt="Зала II с полилеи на тавана, поставка с предмет и витрина вляво" loading="lazy"></button><figcaption>Зала II — съкровището</figcaption></figure></li>
+   <li><figure><button type="button" class="thumb" data-full="assets/img/hub-1200.webp" data-alt="Централната зала с надпис „Хъб“ и конзола за избор на зала" data-caption="Хъб с конзола за избор на зала" aria-label="Увеличи снимката: Хъб с конзола за избор на зала"><img src="assets/img/hub-600.webp" width="600" height="338" alt="Централната зала с надпис „Хъб“ и конзола за избор на зала" loading="lazy"></button><figcaption>Хъб с конзола за избор на зала</figcaption></figure></li>
+   <li><figure><button type="button" class="thumb" data-full="assets/img/shipka-1200.webp" data-alt="Картината „Отбраната на връх Шипка“ на стена, с бутон за разказ до нея" data-caption="Зала I — Шипка" aria-label="Увеличи снимката: Зала I — Шипка"><img src="assets/img/shipka-600.webp" width="600" height="338" alt="Картината „Отбраната на връх Шипка“ на стена, с бутон за разказ до нея" loading="lazy"></button><figcaption>Зала I — Шипка</figcaption></figure></li>
+   <li><figure><button type="button" class="thumb" data-full="assets/img/ww2-1200.webp" data-alt="Черно-бяла историческа снимка в рамка на стена, с бутон за разказ до нея" data-caption="Зала III — 1941 г." aria-label="Увеличи снимката: Зала III — 1941 г."><img src="assets/img/ww2-600.webp" width="600" height="338" alt="Черно-бяла историческа снимка в рамка на стена, с бутон за разказ до нея" loading="lazy"></button><figcaption>Зала III — 1941 г.</figcaption></figure></li>
+   <li><figure><button type="button" class="thumb" data-full="assets/img/menu-1200.webp" data-alt="Главното меню с бутони „Играй“, „Настройки“ и „Изход“ на тъмносин фон" data-caption="Главно меню" aria-label="Увеличи снимката: Главно меню"><img src="assets/img/menu-600.webp" width="600" height="338" alt="Главното меню с бутони „Играй“, „Настройки“ и „Изход“ на тъмносин фон" loading="lazy"></button><figcaption>Главно меню</figcaption></figure></li>
+   <li><figure><button type="button" class="thumb" data-full="assets/img/rescue-1200.webp" data-alt="Изображение в рамка на стена под надпис „Спасяването на българските евреи“" data-caption="Зала III — спасяването на евреите" aria-label="Увеличи снимката: Зала III — спасяването на евреите"><img src="assets/img/rescue-600.webp" width="600" height="338" alt="Изображение в рамка на стена под надпис „Спасяването на българските евреи“" loading="lazy"></button><figcaption>Зала III — спасяването на евреите</figcaption></figure></li>
+  </ul>
+ </div>
+ <dialog class="lightbox" id="lightbox" aria-label="Увеличена снимка" data-of="от">
+  <figure><img src="" alt="" id="lb-img"><figcaption><span id="lb-cap"></span> <span class="lb-count" id="lb-count"></span></figcaption></figure>
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Затвори">×</button>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Предишна снимка">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Следваща снимка">›</button>
+ </dialog>
+</section>
+
+<section class="sec team" id="team" aria-labelledby="team-h">
+ <div class="wrap">
+  <div class="split head">
+   <h2 id="team-h" class="sc reveal">Хората зад проекта</h2>
+   <p class="big reveal">Проектът е създаден, разработен и ръководен от двама ученици от ЧПГДН „СофтУни БУДИТЕЛ“ в София.</p>
+  </div>
+  <ul class="people">
+   <li class="reveal"><h3 class="sc">Виктор Рамакрищна Деванатан</h3><p>Програмиране и интеграция на VR системите: взаимодействията, звука и сцените.</p></li>
+   <li class="reveal"><h3 class="sc">Явор Яворов Николов</h3><p>Триизмерната среда, моделирането и визуалното оформление.</p></li>
+  </ul>
+  <p class="note reveal">Ръководител: Николай Николов Палашев, преподавател.</p>
+  <p class="note reveal">Част от 3D моделите и повечето гласове са създадени с изкуствен интелект, а при подготовката на конкурсната версия е ползван и асистентът Claude Code. Всичко това, заедно с външните материали и техните лицензи, е описано открито във файла <a href="https://github.com/viktord977/bulgaria-museum-the-virtual-experience/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">CREDITS.md</a>.</p>
+ </div>
+</section>
+
+<section class="sec download" id="download" aria-labelledby="dl-h">
+ <div class="wrap">
+  <h2 id="dl-h" class="sc reveal">Готови ли сте да влезете в историята?</h2>
+  <div class="split dl-top">
+   <p class="big reveal">Изходният код, инструментът за компилиране за Windows и скриптовете за инсталиране са в хранилището на проекта в GitHub — свободен софтуер под GNU GPL v3. Готов инсталационен пакет още не е публикуван като издание, затова засега програмата се компилира веднъж от изходния код.</p>
+   <div class="reveal">
+    <a class="btn btn-solid btn-xl" href="https://github.com/viktord977/bulgaria-museum-the-virtual-experience" target="_blank" rel="noopener noreferrer">Изтегли оттук</a>
+    <p class="btn-note">Отваря хранилището в GitHub</p>
+   </div>
+  </div>
+  <div class="dl-cols">
+   <div class="reveal"><h3 class="sc">Изисквания</h3><ul class="plain"><li>Windows компютър, който поддържа PCVR</li><li>Meta Quest 2 с контролери</li><li>Връзка чрез Quest Link или Air Link</li></ul></div>
+   <div class="reveal"><h3 class="sc">Компилиране от изходен код — възможно сега</h3><ol><li>Инсталирай Unity 6000.2.14f1 с Windows Build Support и Git LFS.</li><li>Изпълни git lfs install, после git clone на хранилището.</li><li>Стартирай build-windows.cmd (или в Unity: Museum → Build Windows).</li><li>Готовият пакет се появява в Build/BulgariaVirtualMuseum-Windows.zip.</li></ol></div>
+   <div class="reveal"><h3 class="sc">С готов пакет — когато бъде публикуван</h3><ol><li>Разархивирай пакета.</li><li>Стартирай Install.cmd. Програмата се копира в потребителския профил, без права на администратор, и се създават преки пътища.</li><li>Свържи очилата, отвори пряк път „BulgariaVirtualMuseum“, избери „Играй“, после зала от конзолата в хъба.</li><li>За деинсталиране: Uninstall.cmd или Настройки → Приложения в Windows.</li></ol></div>
+  </div>
+  <p class="warn reveal">Папката FinalBuild в хранилището е по-стара версия: без българския интерфейс и новата музика. Не я използвай за разпространение.</p>
+ </div>
+</section>
+</main>
+<footer class="site-footer">
+ <div class="wrap foot-grid">
+  <div>
+   <a class="brand" href="#top" aria-label="Виртуален музей България"><svg class="logo" viewBox="14 0 72 100" aria-hidden="true" focusable="false"><path class="p" d="M34 6L66 6L61.391 12.453C83.174 9.307 90.153 31.743 72.697 46.428C74.279 49.374 75.303 52.627 75.787 56L24.213 56C24.697 52.627 25.721 49.374 27.303 46.428C9.847 31.743 16.826 9.307 38.609 12.453ZM24.175 65L75.825 65C75.128 70.336 73.165 75.569 70 80C66 86 63 88 61 90L65 95L35 95L39 90C37 88 34 86 30 80C26.835 75.569 24.872 70.336 24.175 65ZM57.752 22.728C57.694 26.795 58.932 31.398 62 36C63.344 36.672 64.589 37.443 65.737 38.3C73.774 29.78 70.681 22.434 57.752 22.728ZM34.263 38.3C35.411 37.443 36.656 36.672 38 36C41.068 31.398 42.306 26.795 42.248 22.728C29.319 22.434 26.226 29.78 34.263 38.3Z"/><path class="a" d="M24.175 65C23.781 61.991 23.79 58.95 24.213 56L75.787 56C76.21 58.95 76.219 61.991 75.825 65L24.175 65Z"/></svg><span class="brand-name sc">Виртуален музей България</span></a>
+   <p>Виртуален музей България — българската история във VR.</p>
+  </div>
+  <nav aria-label="Страници"><h2 class="foot-h">Страници</h2>
+   <ul><li><a href="#about">За проекта</a></li><li><a href="#experience">Преживяването</a></li><li><a href="#gallery">Галерия</a></li><li><a href="#team">Екипът</a></li><li><a href="#download">Изтегляне</a></li></ul>
+  </nav>
+  <nav aria-label="Връзки"><h2 class="foot-h">Връзки</h2>
+   <ul><li><a href="https://github.com/viktord977/bulgaria-museum-the-virtual-experience" target="_blank" rel="noopener noreferrer">Хранилище в GitHub</a></li><li><a href="https://github.com/viktord977/bulgaria-museum-the-virtual-experience/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">Източници и лицензи</a></li><li><a href="privacy/">Поверителност и бисквитки</a></li></ul>
+  </nav>
+ </div>
+ <div class="wrap foot-base"><div class="foot-base-in"><p>© 2026 Виктор Рамакрищна Деванатан и Явор Яворов Николов. Собственият код е под GNU GPL v3 или по-нова версия; външните материали запазват своите лицензи.</p><p>Проект на ученици от ЧПГДН „СофтУни БУДИТЕЛ“, София.</p></div></div>
+</footer>
+<script src="js/site.js" defer></script>
+</body>
+</html>

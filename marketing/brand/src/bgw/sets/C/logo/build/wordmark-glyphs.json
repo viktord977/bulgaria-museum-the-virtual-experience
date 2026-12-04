@@ -1,0 +1,74 @@
+{
+ "units": "wordmark: cap height 100, cap top y=0, baseline y=100, x from the pen origin; index = data-glyph",
+ "text": "ВМБ",
+ "glyphs": [
+  {
+   "index": 1,
+   "char": "В",
+   "x0": 6.27,
+   "x1": 113.47,
+   "pen_x": 0.0,
+   "advance": 117.73,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     12.0,
+     38.46
+    ],
+    [
+     82.43,
+     111.56
+    ]
+   ]
+  },
+  {
+   "index": 2,
+   "char": "М",
+   "x0": 127.07,
+   "x1": 273.2,
+   "pen_x": 117.73,
+   "advance": 164.8,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     127.07,
+     153.33
+    ],
+    [
+     169.62,
+     195.61
+    ],
+    [
+     204.88,
+     230.62
+    ],
+    [
+     246.93,
+     273.2
+    ]
+   ]
+  },
+  {
+   "index": 3,
+   "char": "Б",
+   "x0": 288.8,
+   "x1": 390.8,
+   "pen_x": 282.53,
+   "advance": 112.27,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     294.48,
+     320.68
+    ],
+    [
+     361.58,
+     390.15
+    ]
+   ]
+  }
+ ]
+}
