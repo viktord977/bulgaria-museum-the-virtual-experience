@@ -1,0 +1,12 @@
+# The promotional website is plain static files and must be stored directly in Git
+# (GitHub Pages and Vercel read the files as they are; Git LFS pointers would break them).
+# This overrides the repository-wide Git LFS rules for this directory only.
+* -filter -diff -merge
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff2 binary
+*.woff binary
+*.ttf binary
+*.ico binary

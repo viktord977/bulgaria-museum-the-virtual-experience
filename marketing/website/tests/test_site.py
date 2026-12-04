@@ -2,7 +2,7 @@
 import sys as _s; _s.stdout.reconfigure(encoding="utf8")
 import sys, json, urllib.request, urllib.parse
 from playwright.sync_api import sync_playwright
-BASE='http://127.0.0.1:8765'; OUT='C:/Sticker/marketing/website/screenshots'
+import os; BASE=os.environ.get('BASE','http://127.0.0.1:8765'); OUT=os.environ.get('OUT','C:/Sticker/marketing/website/screenshots')
 fails=[]
 def check(cond,msg):
     print(('PASS ' if cond else 'FAIL ')+msg)
