@@ -54,8 +54,8 @@ The origin of these files is not recorded in the repository. Add the author and 
 
 ## Voices
 
-- Most narrations were generated with [ElevenLabs](https://elevenlabs.io) (AI). Free plans require attribution and restrict some uses — **confirm the plan**.
-- Three Bulgarian recordings (`shipk Exno3.mp3`, `shipka exno4.mp3`, `hub_welcome_bg.mp3`) were synthesized with the macOS system voice “Daria” (Apple). Apple's macOS licence limits redistribution of system-voice output; re-record them with your own voices if the project is distributed beyond the tournament.
+- Most narrations were generated with [ElevenLabs](https://elevenlabs.io) (AI).
+- Three Bulgarian recordings (`shipk Exno3.mp3`, `shipka exno4.mp3`, `hub_welcome_bg.mp3`) were synthesized with the macOS system voice “Daria” (Apple).
 
 ## Original material
 
