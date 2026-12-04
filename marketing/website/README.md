@@ -39,19 +39,22 @@ It checks, on desktop (1440 px) and mobile (375 px), BG and EN: no third-party r
 errors, no horizontal overflow or clipped elements, correct `lang`, anchors, external links, the download button target, language switch,
 smooth-scroll button, lightbox (Enter, arrows, focus trap, Escape, focus return), mobile menu, reduced-motion and no-JS.
 
-## Production build and deployment (nothing has been deployed)
+## Production build and deployment (Vercel)
 
-The `dist/` folder is the site. Use relative paths, so it works at a domain root or in a sub-folder (GitHub Pages project sites).
-For canonical links, `hreflang` and the social-share image (which need absolute URLs) build with the final address:
+Live at **https://virtual-museum-bulgaria.vercel.app** (Vercel project `virtual-museum-bulgaria`). The committed `dist/` folder is what is served: `vercel.json`
+sets `outputDirectory: dist` with no build step. Rebuild and commit `dist/` after changing anything in `src/`:
 
 ```powershell
-python build.py --base https://<user>.github.io/<repo>/
+python build.py --base https://virtual-museum-bulgaria.vercel.app/
 ```
 
-- **GitHub Pages:** publish the contents of `dist/` (for example the `gh-pages` branch, or a Pages workflow that uploads `dist/`). `.nojekyll` is included.
-- **Vercel:** static project, output directory `dist`, no build command (or `python build.py --base https://your-domain/`).
+The base address makes canonical links, `hreflang` and the social-share image absolute. Paths are relative, so the site also works from a sub-folder.
 
-**Before going public:** update `privacy` text (both languages) to name the actual host; confirm the privacy contact (it currently points to the repository's Issues page; a school or personal contact may be preferable); have a native speaker proofread the Bulgarian text.
+**Automatic deployments:** the Vercel project is connected to `viktord977/bulgaria-museum-the-virtual-experience` with Root Directory `marketing/website`, production branch `main`.
+`vercel.json` has `ignoreCommand: git diff --quiet HEAD^ HEAD -- dist vercel.json`, so a push that does not change `dist/` (for example Unity work) skips the build.
+GitHub Pages is not used.
+
+**Before going public:** confirm the privacy contact (it points to the repository's Issues page; a school or personal contact may be preferable) and have a native speaker proofread the Bulgarian text.
 
 ## The download button
 
@@ -73,5 +76,4 @@ Initial transfer about 130–205 KB per page; largest contentful paint under 100
 
 - Screenshots are the six frames from the project documentation (Unity editor, Bulgarian interface, 1200×675). The hero is one of them, enlarged; sharper captures from a new build would improve it.
 - The language choice is not remembered between visits (by design: it lives in the URL, so nothing is stored and no consent question arises).
-- The privacy text does not yet name the hosting provider.
 - No release/installer exists to download (see above).

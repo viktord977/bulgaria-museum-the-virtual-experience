@@ -122,7 +122,7 @@
  "pv2_h": "Who is responsible",
  "pv2_p": "The site is run by the project authors, Viktor Ramakrishna Devanathan and Yavor Yavorov Nikolov, students of ЧПГДН „СофтУни БУДИТЕЛ“, Sofia, with Nikolay Nikolov Palashev as supervisor. For privacy questions, write in the Issues section of the project's GitHub repository.",
  "pv3_h": "What data is processed",
- "pv3_p": "When you open a page, the hosting provider's server receives your IP address, browser type and the page requested, and keeps them in technical logs for security and operation of the service. We do not receive or analyse these logs. Legal basis: our legitimate interest in delivering and securing the site (Article 6(1)(f) GDPR). The hosting provider processes the data under its own privacy policy.",
+ "pv3_p": "When you open a page, the hosting provider's server receives your IP address, browser type and the page requested, and keeps them in technical logs for security and operation of the service. We do not receive or analyse these logs. Legal basis: our legitimate interest in delivering and securing the site (Article 6(1)(f) GDPR). The site is hosted by Vercel Inc. (USA), which processes the data under its own privacy policy (vercel.com/legal/privacy-policy); the processing may take place outside the EU and EEA.",
  "pv4_h": "Cookies and local storage",
  "pv4_p": "The site uses no cookies, localStorage or similar technologies. The language is not remembered in your browser: it is part of the page address — the home address is Bulgarian and /en/ is the English version.",
  "pv5_h": "Links to other sites",
