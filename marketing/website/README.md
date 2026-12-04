@@ -77,3 +77,5 @@ Initial transfer about 130–205 KB per page; largest contentful paint under 100
 - Screenshots are the six frames from the project documentation (Unity editor, Bulgarian interface, 1200×675). The hero is one of them, enlarged; sharper captures from a new build would improve it.
 - The language choice is not remembered between visits (by design: it lives in the URL, so nothing is stored and no consent question arises).
 - No release/installer exists to download (see above).
+
+Automatic deploys: Vercel builds production from `main` when `marketing/website/dist` or `vercel.json` changes.
